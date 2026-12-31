@@ -10,7 +10,7 @@ An exploratory business analytics project that uses Python and Databricks to inv
 **Analysis period:** 30 December 2013 – 16 November 2016  
 **Project type:** Exploratory Data Analysis (EDA), profitability analysis and business insights
 
-[View the Python analysis notebook](Sales_Case_Study_Final_Organised.ipynb)
+[View the Python analysis notebook](1Sales_Case_Study.xlsx 2026-07-30 16_38_49 (1).ipynb)
 
 ## Table of Contents
 
